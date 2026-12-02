@@ -89,7 +89,7 @@ Viết bằng tiếng Việt (giữ thuật ngữ gốc Nhật/Anh), gồm:
 
 | Sách | File | Ngôn ngữ | Ghi chú |
 |------|------|----------|---------|
-| A Brief History of Artificial Intelligence | `books/A_Brief_History_of_Artificial_Intelligence.pdf` | English | 228 trang PDF. Ebook không in số trang; người dùng đếm theo **số trang PDF** (p.35 = đầu Ch.2). Tác giả M. Wooldridge, Flatiron 2021 (© 2020). Chú thích (Notes) ở cuối sách (~PDF p.200+) |
+| A Brief History of Artificial Intelligence | `books/A_Brief_History_of_Artificial_Intelligence.pdf` | English | 228 trang PDF. Ebook không in số trang; người dùng đếm theo **số trang PDF** (p.35 = đầu Ch.2). Tác giả M. Wooldridge, Flatiron 2021 (© 2020). Chú thích (Notes) ở cuối sách: notes Ch.2 bắt đầu ở PDF p.201 |
 
 ## 8. Nhật ký thay đổi
 
