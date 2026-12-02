@@ -17,6 +17,7 @@ honyomi/
 ├── CLAUDE.md                 # File này – quy tắc + nhật ký thay đổi
 ├── books/                    # File sách (PDF...) đang/đã đọc
 ├── templates/                # File pptx mẫu (format slide zemi của người dùng)
+├── scripts/                  # Script dựng slide (python-pptx) + furigana.py
 └── sessions/
     └── YYYY-MM-DD_<sách>_pXX-YY/   # Mỗi buổi đọc một thư mục
         ├── slides.pptx       # Slide tiếng Nhật
@@ -88,7 +89,7 @@ Viết bằng tiếng Việt (giữ thuật ngữ gốc Nhật/Anh), gồm:
 
 | Sách | File | Ngôn ngữ | Ghi chú |
 |------|------|----------|---------|
-| A Brief History of Artificial Intelligence | `books/A_Brief_History_of_Artificial_Intelligence.pdf` | English | 228 trang PDF (chưa xác nhận offset số trang) |
+| A Brief History of Artificial Intelligence | `books/A_Brief_History_of_Artificial_Intelligence.pdf` | English | 228 trang PDF. Ebook không in số trang; người dùng đếm theo **số trang PDF** (p.35 = đầu Ch.2). Tác giả M. Wooldridge, Flatiron 2021 (© 2020). Chú thích (Notes) ở cuối sách (~PDF p.200+) |
 
 ## 8. Nhật ký thay đổi
 
@@ -96,3 +97,4 @@ Viết bằng tiếng Việt (giữ thuật ngữ gốc Nhật/Anh), gồm:
 - **2026-12-02**: Thêm sách *A Brief History of Artificial Intelligence* (EN, 228 trang PDF) vào `books/`. Chưa đọc nội dung, chờ người dùng chỉ định phạm vi trang.
 - **2026-12-02**: Thêm `templates/SLIDE_GUIDE_zemi_ronbun.md` (hướng dẫn slide zemi của người dùng) và chuyển phần format (font MS Mincho, cỡ chữ, màu, bố cục, notes có furigana, không animation) vào mục 4. Chưa có file `研究紹介_v1_original.pptm` (nằm ở repo `ronbun`, session này không truy cập được) → cần người dùng upload vào `templates/`.
 - **2026-12-02**: Người dùng upload template → lưu ở `templates/研究紹介_v1_original.pptm` (16:9, 12 slide, 50 layout, có layout "Blank"). Cập nhật mục 4: dựng slide từ template này, xóa slide cũ, dùng layout Blank.
+- **2026-12-02**: Buổi 1, Ch.2 "The Golden Age" pp.35–39 → `sessions/2026-12_BriefHistoryAI_p35-39/` (slides 15 trang, summary.md, qa.md). Thêm `scripts/build_p35-39.py` (dựng từ template, xoá 11 slide cũ, giữ bìa) và `scripts/furigana.py` (pykakasi + bảng FIX sửa đọc sai, cần `pip install pykakasi`). Bài học: renderer LibreOffice trong container không có MS Mincho nên chỉ kiểm tra tràn chữ gần đúng; pykakasi hay đọc sai 人（にん/ひと）, 止, 生, その後 → thêm vào FIX. Ngày buổi đọc chưa rõ → tên thư mục dùng `2026-12`.
