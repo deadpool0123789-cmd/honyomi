@@ -42,11 +42,21 @@ honyomi/
 ## 4. Quy tắc slide
 
 - Ngôn ngữ: **tiếng Nhật** (thuật ngữ chuyên môn có thể kèm tiếng Anh trong ngoặc khi sách là tiếng Anh).
-- Format: **đơn giản, giống file pptx zemi của người dùng** (mẫu đặt ở `templates/`). Nếu chưa có mẫu → hỏi người dùng hoặc dùng layout trắng, đơn giản.
-- **Ít transition/animation** (mặc định không dùng).
-- Cấu trúc gợi ý: タイトル → 概要/目次 → nội dung theo từng mục của sách → まとめ → 議論したい点/疑問点.
+- Format theo slide zemi của người dùng. Tài liệu gốc: `templates/SLIDE_GUIDE_zemi_ronbun.md` (mục 2 "Theme và định dạng"). Phần nội dung về sEMG trong file đó **không** áp dụng cho repo này.
+- **Template pptx:** dùng `templates/研究紹介_v1_original.pptm` nếu có (layout **"Blank"**, giữ nền màu kem và đường viền trái). Nếu chưa có file → dựng lại theme theo các thông số dưới đây.
+- **Khổ:** 16:9 (13.333 × 7.5 in). Lưu dạng `.pptm` khi có template, còn không thì `.pptx`.
+- **Font:** `MS Mincho` cho cả chữ Latin và chữ Nhật (đặt cả `latin` và `ea`).
+- **Cỡ chữ:** tiêu đề 26 pt đậm; chữ thường 24 pt; bảng khoảng 23 pt (bảng dày thì tối thiểu 20 pt); nhãn hình, chú thích 14–18 pt; tài liệu tham khảo 18 pt; số trang 10 pt. Nếu không vừa thì **tách slide** hoặc chuyển bớt sang notes, **không thu nhỏ chữ** dưới các mức này.
+- **Màu:** chữ `#2C3932`; be `#ECE7DA` (hàng tiêu đề bảng); be nhạt `#F4F1E8` (hàng nhấn); xám `#5E635F` (chú thích, số trang); ô liu `#8A835B`; xám xanh `#D7D9CF` (lưới); cam đỏ `#E15C3D` **chỉ** dùng cho chấm/vạch nhỏ trong hình. Nhấn mạnh bằng **chữ đậm**, không đổi màu chữ.
+- **Bố cục:** tiêu đề ở x=0.85, y≈0.42 in, rộng 11.9 in, căn trái, không có kicker hay gạch chân; vùng nội dung từ x 0.85 → 12.75 in, y 1.3 → 6.9 in; số trang ở góc dưới bên trái; gạch đầu dòng dùng "・", giãn dòng 1.05–1.2.
+- **Tuyệt đối không** dùng animation/transition, bóng đổ, gradient, icon trang trí, chữ meta ("placeholder", "AI生成"...).
+- Hình lấy từ sách (thường có nhãn tiếng Anh) → nếu cần thì vẽ lại với nhãn tiếng Nhật, ghi nguồn `(出典: 書名 p.xx)`; mọi ảnh đều có alt text.
+- Tiêu đề slide nên là **câu kết luận** khi có thể, chứ không chỉ ghi chủ đề.
+- Cấu trúc gợi ý: 表紙 → 本日の範囲/目次 → nội dung theo từng mục của sách → まとめ → 議論したい点/疑問点.
 - Ghi số trang sách tương ứng trên slide (vd: `(p.45)`) để dễ đối chiếu khi thảo luận.
-- Ít chữ, ưu tiên gạch đầu dòng, hình/bảng từ sách khi cần (ghi nguồn).
+- **Speaker notes:** có cho mọi slide, văn です・ます, có furigana dạng `漢字（かな）`; viết xong chạy skill `geonwoo-jeong:japanese-humanizer` (chỉ sửa văn phong).
+- **Quy trình dựng:** dùng skill `slide-maker` / `pptx`, dựng bằng script python-pptx (để làm lại được), render ra ảnh rồi tự kiểm tra từng slide (chữ tràn, chồng, cỡ chữ).
+- **Trung thành với sách:** không bịa số liệu; chỗ nào tự suy luận hoặc lấy từ nguồn ngoài thì ghi rõ.
 
 ## 5. Quy tắc `summary.md` (tóm tắt)
 
@@ -84,3 +94,4 @@ Viết bằng tiếng Việt (giữ thuật ngữ gốc Nhật/Anh), gồm:
 
 - **2026-12-02**: Khởi tạo repo. Tạo `CLAUDE.md` với quy trình, cấu trúc thư mục (`books/`, `templates/`, `sessions/`). Chờ người dùng đẩy file sách và file pptx mẫu zemi.
 - **2026-12-02**: Thêm sách *A Brief History of Artificial Intelligence* (EN, 228 trang PDF) vào `books/`. Chưa đọc nội dung, chờ người dùng chỉ định phạm vi trang.
+- **2026-12-02**: Thêm `templates/SLIDE_GUIDE_zemi_ronbun.md` (hướng dẫn slide zemi của người dùng) và chuyển phần format (font MS Mincho, cỡ chữ, màu, bố cục, notes có furigana, không animation) vào mục 4. Chưa có file `研究紹介_v1_original.pptm` (nằm ở repo `ronbun`, session này không truy cập được) → cần người dùng upload vào `templates/`.
