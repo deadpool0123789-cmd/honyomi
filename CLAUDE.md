@@ -78,8 +78,9 @@ Viết bằng tiếng Việt (giữ thuật ngữ gốc Nhật/Anh), gồm:
 
 | Sách | File | Ngôn ngữ | Ghi chú |
 |------|------|----------|---------|
-| (chưa có) | | | |
+| A Brief History of Artificial Intelligence | `books/A_Brief_History_of_Artificial_Intelligence.pdf` | English | 228 trang PDF (chưa xác nhận offset số trang) |
 
 ## 8. Nhật ký thay đổi
 
 - **2026-12-02**: Khởi tạo repo. Tạo `CLAUDE.md` với quy trình, cấu trúc thư mục (`books/`, `templates/`, `sessions/`). Chờ người dùng đẩy file sách và file pptx mẫu zemi.
+- **2026-12-02**: Thêm sách *A Brief History of Artificial Intelligence* (EN, 228 trang PDF) vào `books/`. Chưa đọc nội dung, chờ người dùng chỉ định phạm vi trang.
