@@ -43,7 +43,7 @@ honyomi/
 
 - Ngôn ngữ: **tiếng Nhật** (thuật ngữ chuyên môn có thể kèm tiếng Anh trong ngoặc khi sách là tiếng Anh).
 - Format theo slide zemi của người dùng. Tài liệu gốc: `templates/SLIDE_GUIDE_zemi_ronbun.md` (mục 2 "Theme và định dạng"). Phần nội dung về sEMG trong file đó **không** áp dụng cho repo này.
-- **Template pptx:** dùng `templates/研究紹介_v1_original.pptm` nếu có (layout **"Blank"**, giữ nền màu kem và đường viền trái). Nếu chưa có file → dựng lại theme theo các thông số dưới đây.
+- **Template pptx:** luôn mở `templates/研究紹介_v1_original.pptm` làm nền (16:9, 12 slide nội dung 研究紹介 cũ). Khi dựng: **xóa hết 12 slide cũ** (hoặc chỉ giữ slide 表紙 rồi sửa chữ), slide mới dùng layout **"Blank"** (giữ nền màu kem và đường viền trái). Không tạo theme mới, không sửa file template gốc, lưu ra file mới trong `sessions/`.
 - **Khổ:** 16:9 (13.333 × 7.5 in). Lưu dạng `.pptm` khi có template, còn không thì `.pptx`.
 - **Font:** `MS Mincho` cho cả chữ Latin và chữ Nhật (đặt cả `latin` và `ea`).
 - **Cỡ chữ:** tiêu đề 26 pt đậm; chữ thường 24 pt; bảng khoảng 23 pt (bảng dày thì tối thiểu 20 pt); nhãn hình, chú thích 14–18 pt; tài liệu tham khảo 18 pt; số trang 10 pt. Nếu không vừa thì **tách slide** hoặc chuyển bớt sang notes, **không thu nhỏ chữ** dưới các mức này.
@@ -95,3 +95,4 @@ Viết bằng tiếng Việt (giữ thuật ngữ gốc Nhật/Anh), gồm:
 - **2026-12-02**: Khởi tạo repo. Tạo `CLAUDE.md` với quy trình, cấu trúc thư mục (`books/`, `templates/`, `sessions/`). Chờ người dùng đẩy file sách và file pptx mẫu zemi.
 - **2026-12-02**: Thêm sách *A Brief History of Artificial Intelligence* (EN, 228 trang PDF) vào `books/`. Chưa đọc nội dung, chờ người dùng chỉ định phạm vi trang.
 - **2026-12-02**: Thêm `templates/SLIDE_GUIDE_zemi_ronbun.md` (hướng dẫn slide zemi của người dùng) và chuyển phần format (font MS Mincho, cỡ chữ, màu, bố cục, notes có furigana, không animation) vào mục 4. Chưa có file `研究紹介_v1_original.pptm` (nằm ở repo `ronbun`, session này không truy cập được) → cần người dùng upload vào `templates/`.
+- **2026-12-02**: Người dùng upload template → lưu ở `templates/研究紹介_v1_original.pptm` (16:9, 12 slide, 50 layout, có layout "Blank"). Cập nhật mục 4: dựng slide từ template này, xóa slide cũ, dùng layout Blank.
